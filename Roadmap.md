@@ -1,9 +1,9 @@
 # Roadmap 
 
 ## Partie 1 - Premier Rapport:
-- [ ] Créer la structure du projet
-- [ ] Intégrer l'outil de recherche en ligne (Tavily).
-- [ ] Demander la génération d'un premier rapport à partir d'une description faite par l'utilisateur et d'informations supplementaires touvé en ligne.
+- [X] Créer la structure du projet
+- [X] Intégrer l'outil de recherche en ligne (Tavily).
+- [x] Demander la génération d'un premier rapport à partir d'une description faite par l'utilisateur et d'informations supplementaires trouvé en ligne.
 
 ## Partie 2 - Plus d'autonomie 
 - [ ] Créer l'outil qui synthétise les rapports hebdomadaires.
