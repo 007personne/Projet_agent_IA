@@ -6,8 +6,8 @@
 - [x] Demander la génération d'un premier rapport à partir d'une description faite par l'utilisateur et d'informations supplementaires trouvé en ligne.
 
 ## Partie 2 - Plus d'autonomie 
-- [ ] Créer l'outil qui synthétise les rapports hebdomadaires.
-- [ ] Créér les générateurs spécifique a la présentation de l'entreprise et a l'état de l'art.
+- [x] Créer l'outil qui synthétise les rapports hebdomadaires.
+- [x] Créér les générateurs spécifique a la présentation de l'entreprise et a l'état de l'art.
 - [ ] Créer un outil qui génère un plan pour le rapport.
 - [ ] Génération d'un rapport intégrant les parties de présentation de l'entreprise et l'état de l'art. Le reste sera générer avec les informations des rapports hebdomadaires.
 

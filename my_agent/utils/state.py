@@ -1,27 +1,10 @@
-from langgraph.graph import StateGraph, MessagesState, START, END
-from src.utils.nodes import reponse_question, tool_node
+from typing import Annotated, List, TypedDict
+import operator
 
-workflow = StateGraph(MessagesState)
-
-workflow.add_node("reponse_question", reponse_question)
-workflow.add_node("tool_node", tool_node)  
-
-def should_continue(state: MessagesState):
-    last_message = state["messages"][-1]
-    if hasattr(last_message, "tool_calls") and last_message.tool_calls:
-        return "tools"
-    return END
-
-# Ajout des arrêtes
-workflow.add_edge(START, "reponse_question")
-workflow.add_conditional_edges("reponse_question",
-    should_continue,
-    {
-        "tools": "tool_node",
-        END: END
-    },
-)
-workflow.add_edge("tool_node", "reponse_question")
-
-# On compile le workflow
-graph = workflow.compile()
+class AgentState(TypedDict):
+    messages: Annotated[list, operator.add]
+    entreprise_info: str      # Contenu de pres_entr.md
+    etat_art: str             # Contenu de etat_art.md
+    rapport_hebdo: str        # Synthèse des rapports
+    plan: List[str]           # Liste des sections du plan
+    current_section: int      # Index de la section en cours de rédaction
